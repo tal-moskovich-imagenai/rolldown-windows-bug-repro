@@ -1,0 +1,23 @@
+{
+  "name": "rolldown-windows-bug-repro",
+  "version": "1.0.0",
+  "description": "Minimal reproduction for Rolldown Windows bundling issue with side-effect imports",
+  "type": "module",
+  "scripts": {
+    "build": "rolldown -c rolldown.config.mjs",
+    "build:prod": "NODE_ENV=production rolldown -c rolldown.config.mjs",
+    "test": "node dist/index.js"
+  },
+  "keywords": [
+    "rolldown",
+    "bug",
+    "windows",
+    "reproduction"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "rolldown": "1.0.0-beta.35"
+  }
+}
+
